@@ -1,0 +1,12 @@
+{
+  "name": "cypress-e2e-framework",
+  "version": "1.0.0",
+  "description": "Automation framework with Cypress.io",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress open",
+    "testLess": "cypress run --browser=chrome --headless cypress/e2e//0-demo/openBrowser.cy.js"
+  },
+  "author": "Josue Cruz Garcia",
+  "license": "ISC"
+}
